@@ -1,4 +1,4 @@
-# 🛍️ ShopBot — Telegram + FastAPI Store Bot
+# 🛍️ ShopBot - Telegram + FastAPI Store Bot
 
 ShopBot is a learning project that combines a **Telegram bot** and a **FastAPI backend** with PostgreSQL database.  
 The bot allows users to browse the product catalog, add items to the cart, edit them, and manage orders.
@@ -7,11 +7,11 @@ The bot allows users to browse the product catalog, add items to the cart, edit 
 
 ## 🚀 Tech Stack
 - [Python 3.13](https://www.python.org/)  
-- [FastAPI](https://fastapi.tiangolo.com/) — backend API  
-- [PostgreSQL](https://www.postgresql.org/) — database  
+- [FastAPI](https://fastapi.tiangolo.com/) - backend API  
+- [PostgreSQL](https://www.postgresql.org/) - database  
 - [SQLAlchemy](https://www.sqlalchemy.org/) + [Databases](https://www.encode.io/databases/) — DB interaction  
-- [Aiogram](https://docs.aiogram.dev/) — Telegram bot  
-- [Docker](https://www.docker.com/) + `docker-compose` — infrastructure (DB + backend)
+- [Aiogram](https://docs.aiogram.dev/) - Telegram bot  
+- [Docker](https://www.docker.com/) + `docker-compose` - infrastructure (DB + backend)
 
 ---
 
